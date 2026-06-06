@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil — Dwicky Megantara</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">DM</div>
+        <div>
+          <div style="font-weight:800">Dwicky Megantara</div>
+          <div style="font-size:13px;color:var(--muted)">Programmer • Mahasiswa • UI enthusiast</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <aside class="card">
+        <div class="profile-photo">
+          <img src="poto.jpeg" alt="Foto Profil">
+        </div>
+
+        <div class="section">
+          <h3>Kontak</h3>
+          <div style="color:var(--muted);">Email: dwicky.megantara@itenas.ac.id<br>Telepon: +62 858 4621 4304<br>Lokasi: Bandung, Indonesia</div>
+        </div>
+
+        <div class="section">
+          <h3>Pendidikan</h3>
+          <div style="color:var(--muted)">
+            <strong>Institut Teknologi Bandung</strong><br>
+            S1 Informatika — 2024 — Sekarang
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Sosial</h3>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <a href="#" class="chip">GitHub</a>
+            <a href="#" class="chip">LinkedIn</a>
+            <a href="#" class="chip">Instagram</a>
+          </div>
+        </div>
+      </aside>
+
+      <main class="card about" id="about">
+        <h1>Dwicky Megantara</h1>
+        <p class="lead">Saya adalah seorang mahasiswa & pengembang web yang tertarik pada UI/UX, algoritma, dan aplikasi web full‑stack. Saya suka membuat antarmuka yang bersih, cepat, dan mudah digunakan.</p>
+
+        <div class="meta">
+          <div class="chip">NIM: 152024055</div>
+          <div class="chip">Mahasiswa</div>
+          <div class="chip">Bandung</div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <div class="section" id="skills">
+              <h3>Skills</h3>
+              <div class="skill"><strong>Python</strong><div class="bar"><i style="width:95%"></i></div></div>
+              <div class="skill"><strong>Golang</strong><div class="bar"><i style="width:85%"></i></div></div>
+              <div class="skill"><strong>Javascript</strong><div class="bar"><i style="width:78%"></i></div></div>
+              <div class="skill"><strong>HTML</strong><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="skill"><strong>UI/UX</strong><div class="bar"><i style="width:72%"></i></div></div>
+            </div>
+
+            <div class="section">
+              <h3>Tools</h3>
+              <div style="color:var(--muted)">VSCode • Git • Figma • Chrome DevTools • Node.js</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section">
+              <h3>Hobby</h3>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <strong>Sepak Bola</strong>
+                  <div style="color:var(--muted);font-size:13px">Pertandingan yang tidak terduga, keterampilan individu yang luar biasa, dan emosi yang kuat memberikan hiburan yang luar biasa bagi pemain maupun penonton.</div>
+                </div>
+                <div class="timeline-item">
+                  <strong>Nangkap Pokemon</strong>
+                  <div style="color:var(--muted);font-size:13px"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section">
+              <h3>Bahasa</h3>
+              <div style="color:var(--muted)">Indonesia (Native) • Inggris (Intermediate)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" id="projects">
+          <h3>Music</h3>
+          <div class="projects">
+            <div class="project">
+              <strong>Sunshine</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px"></div>
+            </div>
+            <div class="project">
+              <strong>Gurita Kota</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" id="contact">
+          <h3>Hubungi Saya</h3>
+          <form class="contact-form" onsubmit="event.preventDefault();alert('Pesan terkirim! (demo)')">
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan" rows="5" required></textarea>
+            <button type="submit">Kirim Pesan</button>
+          </form>
+        </div>
+
+      </main>
+    </section>
+
+    <footer>
+      Dibuat oleh Dwicky Megantara • NIM 152024055 — © 2025
+    </footer>
+  </div>
+</body>
+</html>
